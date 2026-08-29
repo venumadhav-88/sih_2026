@@ -1,0 +1,604 @@
+/* ==========================================================================
+   MindShield AI - Soothing & Therapeutic Aesthetic Design System (SIH)
+   Calming Periwinkle, Serene Teal, Soft Lavender & Pleasant Glassmorphism
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-heading: 'Outfit', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Soothing & Pleasant Therapeutic Palette */
+  --bg-deep: #0a0f1d;
+  --bg-primary: #0e1626;
+  --bg-secondary: #131d33;
+  --bg-surface: rgba(20, 31, 54, 0.72);
+  --bg-surface-hover: rgba(28, 43, 74, 0.82);
+  --bg-glass: rgba(18, 28, 49, 0.65);
+  
+  /* Specular Gentle Glass Borders */
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --border-medium: rgba(255, 255, 255, 0.16);
+  --border-highlight: rgba(255, 255, 255, 0.32);
+  --border-glow-serene: rgba(56, 189, 248, 0.35);
+
+  /* Comforting Typography Colors */
+  --text-primary: #f8fafc;
+  --text-secondary: #cbd5e1;
+  --text-muted: #94a3b8;
+  --text-dim: #64748b;
+
+  /* Pleasant Harmonious Accents */
+  --accent-periwinkle: #818cf8;
+  --accent-indigo: #6366f1;
+  --accent-indigo-soft: #a5b4fc;
+  --accent-teal: #14b8a6;
+  --accent-seafoam: #2dd4bf;
+  --accent-cyan: #38bdf8;
+  --accent-sky: #7dd3fc;
+  --accent-lavender: #c084fc;
+  --accent-mint: #34d399;
+  --accent-coral: #fb7185;
+  --accent-honey: #fbbf24;
+
+  /* Pleasant Risk Indicator Tones (Clear but comforting) */
+  --risk-high-bg: rgba(244, 63, 94, 0.14);
+  --risk-high-text: #fecdd3;
+  --risk-high-border: #fb7185;
+  --risk-high-glow: 0 0 20px rgba(244, 63, 94, 0.28);
+
+  --risk-med-bg: rgba(245, 158, 11, 0.14);
+  --risk-med-text: #fef3c7;
+  --risk-med-border: #fcd34d;
+  --risk-med-glow: 0 0 20px rgba(245, 158, 11, 0.25);
+
+  --risk-low-bg: rgba(45, 212, 191, 0.14);
+  --risk-low-text: #ccfbf1;
+  --risk-low-border: #5eead4;
+  --risk-low-glow: 0 0 20px rgba(45, 212, 191, 0.25);
+
+  /* Rounded Radii for Organic Comfort */
+  --radius-xs: 8px;
+  --radius-sm: 12px;
+  --radius-md: 18px;
+  --radius-lg: 26px;
+  --radius-xl: 34px;
+  --radius-full: 9999px;
+
+  /* Soft Ambient Shadows */
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 12px 32px -4px rgba(7, 12, 26, 0.5);
+  --shadow-lg: 0 24px 48px -8px rgba(7, 12, 26, 0.7);
+  --shadow-serene: 0 0 35px -5px rgba(56, 189, 248, 0.25);
+}
+
+/* ==========================================================================
+   Global Reset & Calming Ambient Atmosphere
+   ========================================================================== */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--bg-deep);
+  color: var(--text-primary);
+  line-height: 1.65;
+  min-height: 100vh;
+  overflow-x: hidden;
+  position: relative;
+  background-image: 
+    radial-gradient(circle at 10% 15%, rgba(99, 102, 241, 0.18) 0%, transparent 45%),
+    radial-gradient(circle at 90% 10%, rgba(45, 212, 191, 0.15) 0%, transparent 45%),
+    radial-gradient(circle at 50% 85%, rgba(192, 132, 252, 0.12) 0%, transparent 55%),
+    radial-gradient(circle at 75% 65%, rgba(56, 189, 248, 0.10) 0%, transparent 40%);
+  background-attachment: fixed;
+  background-size: 100% 100%;
+}
+
+/* Soothing Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 9px;
+  height: 9px;
+}
+::-webkit-scrollbar-track {
+  background: var(--bg-deep);
+}
+::-webkit-scrollbar-thumb {
+  background: #243552;
+  border-radius: 6px;
+  border: 2px solid var(--bg-deep);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #3b5074;
+}
+
+/* ==========================================================================
+   Typography & Pleasant Text Gradients
+   ========================================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.text-gradient {
+  background: linear-gradient(135deg, #ffffff 0%, #e2e8f0 50%, #94a3b8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-serene {
+  background: linear-gradient(135deg, #ffffff 0%, #7dd3fc 50%, #2dd4bf 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-gradient-lavender {
+  background: linear-gradient(135deg, #ffffff 0%, #c084fc 60%, #818cf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* ==========================================================================
+   Therapeutic Frosted Glass Cards
+   ========================================================================== */
+
+.glass-panel {
+  background: linear-gradient(145deg, rgba(20, 31, 55, 0.78) 0%, rgba(14, 22, 40, 0.72) 100%);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.glass-panel::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.2) 50%, transparent 100%);
+  pointer-events: none;
+}
+
+.glass-panel-interactive {
+  background: linear-gradient(145deg, rgba(20, 31, 55, 0.78) 0%, rgba(14, 22, 40, 0.72) 100%);
+  backdrop-filter: blur(24px);
+  border: 1px solid var(--border-subtle);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-md);
+  transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
+  position: relative;
+  overflow: hidden;
+}
+
+.glass-panel-interactive:hover {
+  border-color: rgba(255, 255, 255, 0.22);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-lg), 0 0 25px rgba(56, 189, 248, 0.15);
+}
+
+/* ==========================================================================
+   Buttons with Pleasant Gradients
+   ========================================================================== */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-heading);
+  font-size: 0.925rem;
+  font-weight: 600;
+  cursor: pointer;
+  border: 1px solid transparent;
+  transition: all 0.22s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  white-space: nowrap;
+  user-select: none;
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(rgba(255, 255, 255, 0.15), transparent);
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.btn:hover::after {
+  opacity: 1;
+}
+
+/* Pleasant Primary: Serene Indigo-Teal */
+.btn-primary {
+  background: linear-gradient(135deg, #6366f1 0%, #0ea5e9 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(99, 102, 241, 0.35);
+}
+.btn-primary:hover {
+  background: linear-gradient(135deg, #4f46e5 0%, #0284c7 100%);
+  box-shadow: 0 6px 24px rgba(14, 165, 233, 0.5);
+  transform: translateY(-2px);
+}
+.btn-primary:active {
+  transform: translateY(0);
+}
+
+/* Pleasant Warm Coral for alerts */
+.btn-danger {
+  background: linear-gradient(135deg, #f43f5e 0%, #e11d48 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(244, 63, 94, 0.35);
+}
+.btn-danger:hover {
+  background: linear-gradient(135deg, #fb7185 0%, #f43f5e 100%);
+  box-shadow: 0 6px 24px rgba(244, 63, 94, 0.5);
+  transform: translateY(-2px);
+}
+
+.btn-outline {
+  background: rgba(255, 255, 255, 0.05);
+  color: var(--text-primary);
+  border: 1px solid var(--border-medium);
+  backdrop-filter: blur(10px);
+}
+.btn-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-1px);
+}
+
+/* Soothing Mint Success */
+.btn-success {
+  background: linear-gradient(135deg, #0d9488 0%, #10b981 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 16px rgba(16, 185, 129, 0.3);
+}
+.btn-success:hover {
+  background: linear-gradient(135deg, #0f766e 0%, #059669 100%);
+  box-shadow: 0 6px 24px rgba(16, 185, 129, 0.45);
+  transform: translateY(-2px);
+}
+
+.btn-sm {
+  padding: 6px 14px;
+  font-size: 0.8rem;
+  border-radius: var(--radius-sm);
+}
+
+.btn-lg {
+  padding: 14px 32px;
+  font-size: 1.05rem;
+  border-radius: var(--radius-md);
+}
+
+/* ==========================================================================
+   Harmonious Badges & Status Indicators
+   ========================================================================== */
+
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: var(--radius-full);
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  font-family: var(--font-heading);
+  transition: all 0.2s ease;
+}
+
+.badge-high {
+  background: var(--risk-high-bg);
+  color: var(--risk-high-text);
+  border: 1px solid var(--risk-high-border);
+  box-shadow: var(--risk-high-glow);
+}
+
+.badge-medium {
+  background: var(--risk-med-bg);
+  color: var(--risk-med-text);
+  border: 1px solid var(--risk-med-border);
+  box-shadow: var(--risk-med-glow);
+}
+
+.badge-low {
+  background: var(--risk-low-bg);
+  color: var(--risk-low-text);
+  border: 1px solid var(--risk-low-border);
+  box-shadow: var(--risk-low-glow);
+}
+
+.badge-neutral {
+  background: rgba(255, 255, 255, 0.06);
+  color: var(--text-secondary);
+  border: 1px solid var(--border-subtle);
+}
+
+/* ==========================================================================
+   Micro-Animations & Pulsing Radars
+   ========================================================================== */
+
+@keyframes pulse-red {
+  0% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0.6); }
+  70% { box-shadow: 0 0 0 12px rgba(244, 63, 94, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(244, 63, 94, 0); }
+}
+
+@keyframes pulse-amber {
+  0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.5); }
+  70% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0); }
+}
+
+.pulse-urgent {
+  animation: pulse-red 1.8s infinite cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+.pulse-medium {
+  animation: pulse-amber 2.2s infinite cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+/* ==========================================================================
+   Calming Breathing Sanctuary Animated Concentric Guide
+   ========================================================================== */
+
+.breathing-guide {
+  width: 230px;
+  height: 230px;
+  border-radius: 50%;
+  margin: 16px auto;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: radial-gradient(circle, rgba(56, 189, 248, 0.35) 0%, rgba(45, 212, 191, 0.2) 60%, transparent 100%);
+  border: 2px solid rgba(56, 189, 248, 0.6);
+  box-shadow: 0 0 55px rgba(56, 189, 248, 0.35), inset 0 0 30px rgba(45, 212, 191, 0.25);
+  transition: all 0.3s ease;
+}
+
+.breathing-guide::before {
+  content: '';
+  position: absolute;
+  inset: -14px;
+  border-radius: 50%;
+  border: 1px dashed rgba(45, 212, 191, 0.4);
+  pointer-events: none;
+}
+
+/* ==========================================================================
+   Homepage Hero & Layout — Pleasant, Centered, Calming
+   ========================================================================== */
+.homepage {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  align-items: stretch;
+}
+
+.hero-section {
+  display: grid;
+  grid-template-columns: 1fr 420px;
+  gap: 36px;
+  align-items: center;
+  padding: 64px 6vw;
+  background: linear-gradient(180deg, rgba(12,18,34,0.12) 0%, transparent 100%);
+}
+
+.hero-card {
+  padding: 36px;
+  border-radius: var(--radius-xl);
+  background: linear-gradient(180deg, rgba(20,31,55,0.76), rgba(14,22,40,0.6));
+  border: 1px solid var(--border-subtle);
+  box-shadow: var(--shadow-lg), var(--shadow-serene);
+}
+
+.hero-title {
+  margin-bottom: 12px;
+  font-size: clamp(1.6rem, 3.8vw, 2.4rem);
+  line-height: 1.05;
+  color: var(--text-primary);
+}
+
+.hero-subtitle {
+  color: var(--text-secondary);
+  margin-bottom: 18px;
+  font-size: 1rem;
+}
+
+.hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 26px;
+  border-radius: var(--radius-lg);
+  background: radial-gradient(circle at 30% 20%, rgba(99,102,241,0.08), transparent 25%),
+              radial-gradient(circle at 80% 80%, rgba(45,212,191,0.06), transparent 25%);
+  border: 1px solid rgba(255,255,255,0.03);
+}
+
+.hero-cta {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+@media (max-width: 980px) {
+  .hero-section {
+    grid-template-columns: 1fr;
+    padding: 36px 5vw;
+    gap: 18px;
+  }
+  .hero-visual { order: -1; }
+}
+
+/* Small helper to give header a subtle glass nav */
+.nav-glass {
+  position: sticky;
+  top: 14px;
+  margin: 12px 6vw;
+  padding: 10px 14px;
+  border-radius: 999px;
+  backdrop-filter: blur(8px);
+  background: rgba(18,28,49,0.35);
+  border: 1px solid rgba(255,255,255,0.04);
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.breathing-guide.inhale {
+  animation: breathInhale 4s ease-in-out forwards;
+}
+.breathing-guide.hold {
+  animation: breathHold 4s linear forwards;
+}
+.breathing-guide.exhale {
+  animation: breathExhale 4s ease-in-out forwards;
+}
+
+@keyframes breathInhale {
+  from { 
+    transform: scale(0.85); 
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3); 
+    border-color: rgba(56, 189, 248, 0.5);
+  }
+  to { 
+    transform: scale(1.22); 
+    box-shadow: 0 0 70px rgba(45, 212, 191, 0.65); 
+    border-color: rgba(45, 212, 191, 0.85);
+  }
+}
+
+@keyframes breathHold {
+  from { 
+    transform: scale(1.22); 
+    box-shadow: 0 0 70px rgba(45, 212, 191, 0.65); 
+  }
+  to { 
+    transform: scale(1.22); 
+    box-shadow: 0 0 70px rgba(192, 132, 252, 0.65); 
+    border-color: rgba(192, 132, 252, 0.85);
+  }
+}
+
+@keyframes breathExhale {
+  from { 
+    transform: scale(1.22); 
+    box-shadow: 0 0 70px rgba(192, 132, 252, 0.65); 
+  }
+  to { 
+    transform: scale(0.85); 
+    box-shadow: 0 0 25px rgba(56, 189, 248, 0.3); 
+    border-color: rgba(56, 189, 248, 0.5);
+  }
+}
+
+/* ==========================================================================
+   Form Inputs & Interactive Controls
+   ========================================================================== */
+
+input, textarea, select {
+  width: 100%;
+  background: rgba(15, 24, 43, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-md);
+  padding: 12px 18px;
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  font-size: 0.95rem;
+  transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  outline: none;
+}
+
+input:focus, textarea:focus, select:focus {
+  border-color: var(--accent-cyan);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.25), 0 0 15px rgba(56, 189, 248, 0.2);
+  background: rgba(18, 29, 52, 0.95);
+}
+
+input::placeholder, textarea::placeholder {
+  color: var(--text-muted);
+}
+
+/* Sliders */
+input[type="range"] {
+  accent-color: var(--accent-cyan);
+  cursor: pointer;
+}
+
+/* ==========================================================================
+   Audio Waveform Canvas
+   ========================================================================== */
+
+.waveform-canvas {
+  width: 100%;
+  height: 95px;
+  border-radius: var(--radius-md);
+  background: rgba(10, 16, 30, 0.9);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  box-shadow: inset 0 0 20px rgba(0, 0, 0, 0.5);
+}
+
+/* ==========================================================================
+   Tables & Data Rows
+   ========================================================================== */
+
+table tbody tr {
+  transition: background 0.15s ease;
+}
+
+table tbody tr:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+/* ==========================================================================
+   Print Optimization
+   ========================================================================== */
+
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+  header, footer, nav, button {
+    display: none !important;
+  }
+  #printable-report {
+    color: #000000 !important;
+    background: #ffffff !important;
+  }
+}
